@@ -323,23 +323,3 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 ```
 
 Deploy `frontend/dist` to a static host or integrate it with your preferred web server. Configure the static host to route unknown application routes to `index.html`.
-
-## Testing Ollama
-
-A minimal Ollama test script is included:
-
-```bash
-python TEST.py
-```
-
-It sends a “What is RAG?” request to the `mistral` model.
-
-## License
-
-The repository currently includes `LICENSE.md`, but it contains only the text `hi`. It does not establish a recognized software license. Add an appropriate license before distributing or reusing the project.
-
-## Follow-up Questions
-
-- How should the `/api/v1/chat` and `/api/v1/documents` route contracts be documented with example requests?
-- Which secrets in `backend/app/core/config.py` have already been exposed and need immediate rotation?
-- Should the repository remove generated directories and the committed SQLite database before deployment?
